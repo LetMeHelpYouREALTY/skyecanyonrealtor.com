@@ -61,7 +61,7 @@ export default async function PropertyPage({ params }: PropertyPageProps) {
               <li>/</li>
               <li>
                 <a
-                  href="http://drjanduffy.realscout.com/"
+                  href="https://drjanduffy.realscout.com/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-blue-600"
